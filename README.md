@@ -122,3 +122,21 @@ The SQLite database is stored in a persistent Docker volume.
 - Add transaction notifications.
 - Improve logging and error handling.
 - Add more automated tests.
+## Outstanding Items and Future Improvements
+
+The core transfer service has been implemented, and the main API endpoints have been tested. However, due to the time available, the following areas could benefit from further work:
+
+1. **Fee Calculation Unit Tests:** The fee calculation logic has been corrected and integrated into the API. Dedicated unit tests covering all five scenarios specified in Task 2 have not yet been added.
+
+2. **Docker Configuration:** The Dockerfile and Docker Compose configuration have been created. The complete setup still requires further verification to ensure the API and database start together as required.
+
+3. **Environment Configuration:** The `.env.example` file has been provided. Further verification of environment variable loading and configuration is still required.
+
+4. **Presentation:** If shortlisted, a demonstration of the application will be given, covering the API operations, database queries and design decisions.
+
+### Future Improvements
+
+- Expand automated test coverage.
+- Improve error handling and logging.
+- Strengthen deployment and configuration testing.
+- Introduce authentication and additional security features.
